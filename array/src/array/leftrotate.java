@@ -13,7 +13,7 @@ public class leftrotate {
 		}
 		}
 		arr[n-1]=first;
-		System.out.println(arr[n-1]);
+		System.out.println();
 
 	}
 
